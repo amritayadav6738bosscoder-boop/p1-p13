@@ -1,0 +1,287 @@
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #faf7ff;
+    color: #302344;
+    line-height: 1.6;
+}
+
+/* HEADER */
+.header {
+    background-color: white;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #5b3b8a;
+}
+
+.logo span {
+    color: #b58ae8;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #302344;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #8b5fc7;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 85px 20px 65px;
+    background: linear-gradient(135deg, #e9ddfa, #faf7ff);
+}
+
+.tagline {
+    color: #8b5fc7;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #5b3b8a;
+    margin: 12px 0;
+}
+
+.hero p:last-child {
+    max-width: 650px;
+    margin: auto;
+}
+
+/* PROJECT SECTION */
+.projects-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 65px 25px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    color: #5b3b8a;
+    font-size: 32px;
+}
+
+.section-heading p {
+    margin-top: 8px;
+    color: #766a83;
+}
+
+/* PROJECT GRID */
+.projects-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+}
+
+/* PROJECT CARD */
+.project-card {
+    background-color: white;
+    border-radius: 14px;
+    overflow: hidden;
+
+    box-shadow: 0 5px 18px rgba(48, 35, 68, 0.09);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(48, 35, 68, 0.16);
+}
+
+/* FEATURED CARD */
+.featured {
+    grid-column: span 2;
+}
+
+.project-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.featured img {
+    height: 280px;
+}
+
+/* PROJECT CONTENT */
+.project-content {
+    padding: 22px;
+}
+
+.project-category {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    color: #8b5fc7;
+}
+
+.project-content h3 {
+    font-size: 23px;
+    color: #4b2d75;
+    margin: 10px 0;
+}
+
+.project-content p {
+    color: #766a83;
+    margin-bottom: 15px;
+}
+
+/* TECHNOLOGY TAGS */
+.technology-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.technology-list span {
+    background-color: #eee5fb;
+    color: #5b3b8a;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* PROJECT LINK */
+.project-link {
+    display: inline-block;
+    color: #7045a5;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.project-link:hover {
+    color: #b58ae8;
+}
+
+/* CONTACT */
+.contact-section {
+    text-align: center;
+    padding: 65px 20px;
+    background-color: #e9ddfa;
+}
+
+.contact-section h2 {
+    color: #5b3b8a;
+    font-size: 30px;
+}
+
+.contact-section p {
+    margin: 10px 0 20px;
+}
+
+.contact-button {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #5b3b8a;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.contact-button:hover {
+    background-color: #8b5fc7;
+}
+
+/* FOOTER */
+footer {
+    background-color: #302344;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .featured {
+        grid-column: span 2;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .featured {
+        grid-column: span 1;
+    }
+
+    .project-card img,
+    .featured img {
+        height: 200px;
+    }
+
+    .projects-section {
+        padding: 45px 18px;
+    }
+}

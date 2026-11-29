@@ -1,0 +1,245 @@
+
+/* =================================
+   P7 - DESIGN TOKENS
+================================= */
+
+:root {
+    /* Colors */
+    --primary-color: #6c3fa0;
+    --secondary-color: #4b2675;
+    --accent-color: #d8bfff;
+    --background-color: #f7f3ff;
+    --surface-color: #ffffff;
+    --text-color: #333333;
+    --muted-color: #777777;
+
+    /* Typography */
+    --font-family: Arial, sans-serif;
+    --heading-size: 2rem;
+    --body-size: 1rem;
+    --small-size: 0.875rem;
+
+    /* Spacing */
+    --space-small: 10px;
+    --space-medium: 20px;
+    --space-large: 40px;
+
+    /* Borders */
+    --border-radius: 12px;
+    --border-width: 2px;
+
+    /* Shadows */
+    --card-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* =================================
+   GLOBAL STYLES
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-family);
+    font-size: var(--body-size);
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.7;
+}
+
+/* =================================
+   HEADER
+================================= */
+
+.header {
+    background-color: var(--primary-color);
+    color: var(--surface-color);
+    text-align: center;
+    padding: var(--space-large) var(--space-medium);
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    margin-bottom: var(--space-small);
+}
+
+/* =================================
+   NAVIGATION
+================================= */
+
+.navbar {
+    background-color: var(--secondary-color);
+    text-align: center;
+    padding: var(--space-medium);
+}
+
+.navbar a {
+    color: var(--surface-color);
+    text-decoration: none;
+    margin: 0 var(--space-small);
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: var(--accent-color);
+}
+
+/* =================================
+   HERO
+================================= */
+
+.hero {
+    text-align: center;
+    padding: 70px var(--space-medium);
+    background-color: var(--accent-color);
+    border-radius: var(--border-radius);
+    margin-bottom: var(--space-large);
+}
+
+.eyebrow {
+    color: var(--secondary-color);
+    font-size: var(--small-size);
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    color: var(--secondary-color);
+    margin: var(--space-medium) 0;
+}
+
+.hero-text {
+    max-width: 650px;
+    margin: 0 auto var(--space-large);
+}
+
+/* =================================
+   BUTTON
+================================= */
+
+.button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--surface-color);
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: var(--border-radius);
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: var(--secondary-color);
+}
+
+/* =================================
+   MAIN SECTIONS
+================================= */
+
+main {
+    width: 88%;
+    max-width: 1050px;
+    margin: 30px auto;
+}
+
+.section {
+    background-color: var(--surface-color);
+    padding: var(--space-large);
+    margin-bottom: var(--space-large);
+    border-radius: var(--border-radius);
+    box-shadow: var(--card-shadow);
+}
+
+.section h2 {
+    color: var(--primary-color);
+    font-size: var(--heading-size);
+    margin-bottom: var(--space-medium);
+}
+
+/* =================================
+   SKILLS
+================================= */
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-small);
+}
+
+.skills span {
+    background-color: var(--background-color);
+    color: var(--secondary-color);
+    padding: var(--space-small) var(--space-medium);
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+/* =================================
+   PROJECT CARDS
+================================= */
+
+.project-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-medium);
+}
+
+.project-card {
+    flex: 1 1 230px;
+    background-color: var(--background-color);
+    padding: var(--space-medium);
+    border-radius: var(--border-radius);
+    box-shadow: var(--card-shadow);
+}
+
+.project-card h3 {
+    color: var(--primary-color);
+    margin-bottom: var(--space-small);
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+.footer {
+    background-color: var(--secondary-color);
+    color: var(--surface-color);
+    text-align: center;
+    padding: var(--space-medium);
+    font-size: var(--small-size);
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 600px) {
+
+    main {
+        width: 94%;
+    }
+
+    .header h1 {
+        font-size: 2rem;
+    }
+
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+
+    .section {
+        padding: var(--space-medium);
+    }
+
+    .navbar a {
+        display: inline-block;
+        margin: 5px;
+    }
+}
